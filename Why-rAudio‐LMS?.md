@@ -13,7 +13,7 @@
 - CD player.
 - Radio.
 
-## NAS Integration
+### NAS Integration
 
 Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in this [https://github.com/lovehifi/lmsbub](https://github.com/lovehifi/lmsbub).
 
