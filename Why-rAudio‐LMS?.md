@@ -20,7 +20,7 @@ Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in this:
 
 - rAudio excels in audio output.
 - LMS plays everything it has to offer through rAudio.
-- LMS acts as the server while rAudio functions as the player.
+- LMS acts as the server, while rAudio functions as the player, rendering audio for an optimal listening experience.
 
 ## How to Use
 - Turn on UPNP in rAudio settings.
