@@ -1,5 +1,3 @@
-# rAudio-LMS
-
 ## Why LMS?
 
 ### Versatility of LMS
