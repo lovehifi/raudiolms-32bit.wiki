@@ -14,8 +14,8 @@
 ### NAS Integration
 
 Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in this:
-- [LMS-BubbleUPNP Server](https://github.com/lovehifi/lmsbub).
-- [LMS-BubbleUPNP Server - another version](https://github.com/lovehifi/lmsbub9).
+- [LMS-BubbleUPNP lmsbub](https://github.com/lovehifi/lmsbub).
+- [LMS-BubbleUPNP lmsbub9 - another version](https://github.com/lovehifi/lmsbub9).
 - [Play your music on BubbleUPnP Server (Local or Internet) with rAudio](https://github.com/lovehifi/raudiobub)
 ## rAudio's Sound Strength
 
