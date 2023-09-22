@@ -61,7 +61,8 @@ You can install this setup on an Android box to turn your TV screen into a displ
 
 ------------------------
 >
-### [LMS modern-skin for LMS-rAudio](https://github.com/lovehifi/lms-modern-skin)
+### LMS Skin
+[LMS modern-skin for LMS-rAudio](https://github.com/lovehifi/lms-modern-skin)
 >
 ----------------------
 >
