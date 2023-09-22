@@ -59,10 +59,13 @@ Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in this:
 
 You can install this setup on an Android box to turn your TV screen into a display for your Pi.
 
--------------------------
+------------------------
+>
 [LMS modern-skin for LMS-rAudio](https://github.com/lovehifi/lms-modern-skin)
+>
 ----------------------
-##Radios playlist
+>
+### Radios playlist
 Here are 35 Radio Playlist files, with approximately 800 - 900 Music Radios.
 [Radios playlist](https://github.com/lovehifi/playlist-radio)
 You can add and listen to them using any program (phone, foobar2000, Pi, LMS...).
