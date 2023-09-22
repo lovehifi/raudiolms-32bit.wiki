@@ -61,12 +61,11 @@ You can install this setup on an Android box to turn your TV screen into a displ
 
 ------------------------
 >
-[LMS modern-skin for LMS-rAudio](https://github.com/lovehifi/lms-modern-skin)
+### [LMS modern-skin for LMS-rAudio](https://github.com/lovehifi/lms-modern-skin)
 >
 ----------------------
 >
 ### Radios playlist
-Here are 35 Radio Playlist files, with approximately 800 - 900 Music Radios.
-[Radios playlist](https://github.com/lovehifi/playlist-radio)
+Here are 35 [Radios playlist](https://github.com/lovehifi/playlist-radio) files, with approximately 800 - 900 Music Radios.
 You can add and listen to them using any program (phone, foobar2000, Pi, LMS...).
 
