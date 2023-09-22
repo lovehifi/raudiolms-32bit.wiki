@@ -58,3 +58,6 @@ Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in this:
 ## Enhance Your Experience
 
 You can install this setup on an Android box to turn your TV screen into a display for your Pi.
+
+-------------------------
+[LMS modern-skin for LMS-rAudio](https://github.com/lovehifi/lms-modern-skin)
