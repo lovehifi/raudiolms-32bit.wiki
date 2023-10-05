@@ -78,6 +78,11 @@ You can add and listen to them using any program (phone, foobar2000, Pi, LMS...)
 >
 https://github.com/lovehifi/tidal-raudio
 >
+Tidal Connect for rAudio 64 bit (Pi 4)
+>
+https://github.com/lovehifi/tidal-raudio-pi4/
+>
+>
 ------------------
 ### rAudio
 >
