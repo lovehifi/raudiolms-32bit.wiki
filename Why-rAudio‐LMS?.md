@@ -55,7 +55,7 @@ Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in this:
 - Each time you open the app, it displays the LMS Material interface.
 - LMS Interface + Kiosk = App Control
 
-## Enhance Your Experience
+#### Enhance Your Experience
 
 You can install this setup on an Android box to turn your TV screen into a display for your Pi.
 
