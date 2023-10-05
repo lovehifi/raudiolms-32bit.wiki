@@ -81,6 +81,10 @@ https://github.com/lovehifi/tidal-raudio
 https://github.com/lovehifi/tidal-raudio-pi4/
 >
 >
+
+--------------
+### LMS - Aprenderer UPnP/DLNA Renderer for rAudio
+https://github.com/lovehifi/ap
 ------------------
 ### rAudio
 >
