@@ -35,7 +35,7 @@ Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in this:
 - In LMS, go to Server menu, Basic Settings, and choose mysqueezebox.com.
 - Add your mysqueezebox account (Tidal should be added beforehand). Tidal will appear with a logged-in status.
 
-### If you don't have an account yet:
+#### If you don't have an account yet:
 
 - Previously, to link Tidal via mysqueezebox.com, you needed to use a VPN for a foreign location.
 - If you don't have a mysqueezebox account, go to mysqueezebox.com, create an account, and add Tidal under Apps.
