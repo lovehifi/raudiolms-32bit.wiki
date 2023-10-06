@@ -58,8 +58,39 @@ Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in this:
 #### Enhance Your Experience
 
 You can install this setup on an Android box to turn your TV screen into a display for your Pi.
+---------
 
+### To play DSD via I2S DAC on Pi 4:
+
+1./ Active the DSDPlayer plugin on LMS.
+>
+2./ Setting File Types on LMS: DFF and DSF formats, select Disable - Not set to Native.
+>
+3./ Check the sound card number, run this command: 
+>
+> cat /proc/asound/cards
+>
+Sample: 
+**0** [audioinjectorpi]: audioinjector-p - audioinjector-pi-soundcard
+
+>
+4./ If the card in use is number 0. Edit and assign 0 to -o hw:0 as follows:
+>
+> nano /opt/sq/sq.service
+>
+Sample:
+ExecStart=/opt/sq/squeezelite64 -o **hw:0** -n SQ64-rAudio -s 127.0.0.1 -m 00:00:00:00:00:00
+>
+
+>
+Restart:
+>
+> systemctl daemon-reload && systemctl restart sq.service
+>
+> systemctl status sq.service
+---------
 ------------------------
+
 >
 ### LMS Skin
 [LMS modern-skin for LMS-rAudio](https://github.com/lovehifi/lms-modern-skin)
