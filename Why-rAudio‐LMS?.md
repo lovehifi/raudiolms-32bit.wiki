@@ -58,6 +58,7 @@ Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in this:
 #### Enhance Your Experience
 
 You can install this setup on an Android box to turn your TV screen into a display for your Pi.
+>
 ---------
 
 ### To play DSD via I2S DAC on Pi 4:
@@ -88,7 +89,7 @@ Restart:
 > systemctl daemon-reload && systemctl restart sq.service
 >
 > systemctl status sq.service
----------
+
 ------------------------
 
 >
