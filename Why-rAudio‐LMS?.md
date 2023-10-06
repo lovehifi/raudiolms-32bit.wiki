@@ -61,7 +61,7 @@ You can install this setup on an Android box to turn your TV screen into a displ
 >
 ---------
 
-### To play DSD via I2S DAC on Pi 4:
+### To play DSD via I2S DAC on Pi 4?
 
 1./ Active the DSDPlayer plugin on LMS.
 >
