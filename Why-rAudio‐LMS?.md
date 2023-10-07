@@ -108,7 +108,9 @@ You can add and listen to them using any program (phone, foobar2000, Pi, LMS...)
 --------------------
 ### If you want to use Tidal Connect on rAudio, you can try it at this repository:
 >
-https://github.com/lovehifi/tidal-raudio-pi4/
+https://github.com/lovehifi/tidal-raudio
+>
+https://github.com/lovehifi/tidal-raudio-pi4
 >
 >
 
