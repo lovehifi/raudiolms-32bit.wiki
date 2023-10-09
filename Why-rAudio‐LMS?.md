@@ -13,7 +13,7 @@
 
 ### NAS Integration
 Local- Follow this repository to use your NAS or connect your Music Folder from PC with rAudio-LMS.
-- [Tips for using rAudio and LMS](https://github.com/lovehifi/addraudio#tips-for-using-raudio-and-lms)
+- [Tips for using rAudio and LMS](https://github.com/lovehifi/addraudio#tips-for-using-raudio-and-lms) (Add NAS,...)
 
 
 Online - Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in this:
