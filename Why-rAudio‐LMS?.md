@@ -12,11 +12,17 @@
 - Radio.
 
 ### NAS Integration
+#### Local
+[Tips for using rAudio and LMS](https://github.com/lovehifi/addraudio#tips-for-using-raudio-and-lms)
+>
+[Add NAS to rAudio**](https://github.com/lovehifi/addraudio#add-nas-to-raudio)
 
+#### Online
 Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in this:
 - [LMS-BubbleUPNP lmsbub](https://github.com/lovehifi/lmsbub).
 - [LMS-BubbleUPNP lmsbub9 - another version](https://github.com/lovehifi/lmsbub9).
 - [Play your music on BubbleUPnP Server (Local or Internet) with rAudio](https://github.com/lovehifi/raudiobub)
+
 ## rAudio's Sound Strength
 
 - rAudio excels in audio output.
