@@ -12,16 +12,12 @@
 - Radio.
 
 ### NAS Integration
-Local:
->
-Follow this repository to use your NAS or connect your Music Folder from PC with rAudio-LMS.
+Local- Follow this repository to use your NAS or connect your Music Folder from PC with rAudio-LMS.
 >
 [Tips for using rAudio and LMS](https://github.com/lovehifi/addraudio#tips-for-using-raudio-and-lms)
 
 
-Online:
->
-Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in this:
+Online - Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in this:
 - [LMS-BubbleUPNP lmsbub](https://github.com/lovehifi/lmsbub).
 - [LMS-BubbleUPNP lmsbub9 - another version](https://github.com/lovehifi/lmsbub9).
 - [Play your music on BubbleUPnP Server (Local or Internet) with rAudio](https://github.com/lovehifi/raudiobub)
