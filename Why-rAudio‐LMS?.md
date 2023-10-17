@@ -32,6 +32,7 @@ Online - Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in
 - LMS web interface at IP:9000.
 - Select rAudio UPNP Player: Click on the rAudio UPNP player to select it for playback.
 - Play your music, and LMS will auto-send the link to play on rAudio.
+- Play your music from LMS to Squeezelite player (support multi-player). All-in-one Pi.
 - LMS supports direct folder playback. To scan (displaying cover art), add folders to be scanned.
 
 ## Using Tidal
@@ -84,7 +85,7 @@ Sample:
 > nano /opt/sq/sq.service
 >
 Sample:
-ExecStart=/opt/sq/squeezelite64 -o **hw:0** -n SQ64-rAudio -s 127.0.0.1 -m 00:00:00:00:00:00
+ExecStart=/opt/sq/squeezelite64 -o **hw:0** -n SQ64-rAudio -s 127.0.0.1 -m 00:00:00:00:00:00 -W
 >
 
 >
