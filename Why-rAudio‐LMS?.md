@@ -31,7 +31,7 @@ Online - Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in
 - Turn on UPNP in rAudio settings.
 - LMS web interface at IP:9000.
 - Select rAudio UPNP Player: Click on the rAudio UPNP player to select it for playback.
-- Play your music, and LMS will auto-send the link to play on rAudio.
+- Play your music, and LMS will auto-send the link to play on rAudio UPNP.
 - Play your music from LMS to Squeezelite player (support multi-player). All-in-one Pi.
 - LMS supports direct folder playback. To scan (displaying cover art), add folders to be scanned.
 
