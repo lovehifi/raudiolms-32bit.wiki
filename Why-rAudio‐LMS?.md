@@ -146,3 +146,4 @@ How to create a perfect and feature-rich Music Server-Player with a user-friendl
 https://github.com/lovehifi/build-lms-sq-raudio
 >
 ----------------
+# [Tips for using rAudio and LMS](https://github.com/lovehifi/addraudio/blob/main/README.md#tips-for-using-raudio-and-lms)
