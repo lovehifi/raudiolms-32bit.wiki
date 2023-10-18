@@ -139,11 +139,11 @@ https://github.com/rern/rAudio/releases
 
 >
 -----------------------
-# [Build LMS-rAudio for Pi 2, Pi 3 and Pi 4](https://github.com/lovehifi/build-lms-sq-raudio)
+## [Build LMS-rAudio for Pi 2, Pi 3 and Pi 4](https://github.com/lovehifi/build-lms-sq-raudio)
 >
 How to create a perfect and feature-rich Music Server-Player with a user-friendly, easy-to-use, and visually appealing interface, coupled with outstanding sound quality on your Raspberry Pi? Choose rAudio on the Arch Linux platform to turn this into a reality. (Pi 2, Pi 3, and Pi 4).
 >
 https://github.com/lovehifi/build-lms-sq-raudio
 >
 ----------------
-# [Tips for using rAudio and LMS](https://github.com/lovehifi/addraudio/blob/main/README.md#tips-for-using-raudio-and-lms)
+## [Tips for using rAudio and LMS](https://github.com/lovehifi/addraudio/blob/main/README.md#tips-for-using-raudio-and-lms)
