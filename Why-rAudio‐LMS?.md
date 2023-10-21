@@ -67,7 +67,6 @@ You can install this setup on an Android box to turn your TV screen into a displ
 
 -----------
 ## App Control for LMSrAudio
->
 ![Screenshot](App_RuneAudio.jpg)
 >
 ---------
