@@ -64,6 +64,12 @@ Online - Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in
 
 You can install this setup on an Android box to turn your TV screen into a display for your Pi.
 >
+
+-----------
+## Using App Control for LMSrAudio
+>
+![Screenshot](App_RuneAudio.jpg)
+>
 ---------
 
 ### To play DSD via I2S DAC on Pi 4
