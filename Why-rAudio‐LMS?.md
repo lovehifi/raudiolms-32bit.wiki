@@ -35,7 +35,7 @@ Online - Want to enjoy music from your NAS using LMS-rAudio? Follow the guide in
 - Play your music from LMS to Squeezelite player (support multi-player). All-in-one Pi.
 - LMS supports direct folder playback. To scan (displaying cover art), add folders to be scanned.
 
-## Using Tidal
+## Use Tidal
 
 - In LMS, go to Server menu, Basic Settings, and choose mysqueezebox.com.
 - Add your mysqueezebox account (Tidal should be added beforehand). Tidal will appear with a logged-in status.
@@ -66,7 +66,7 @@ You can install this setup on an Android box to turn your TV screen into a displ
 >
 
 -----------
-## Using App Control for LMSrAudio
+## App Control for LMSrAudio
 >
 ![Screenshot](App_RuneAudio.jpg)
 >
